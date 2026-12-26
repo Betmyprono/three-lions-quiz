@@ -2824,7 +2824,7 @@ export const quizzes = [
       { value: "647", label: "McDermott league apps" },
     ],
     imageAlt:
-      "Retro framed poster of Grimsby's black-and-white stadium with GRIMSBY on the stand, Grimsby Dock Tower, a minster, a pier and a trawler on the Humber behind, a football and a black-and-white scarf in the foreground, and a GTFC crest with 1878",
+      "Retro framed cartoon poster of Blundell Park seen from above, surrounded by red-brick terraced houses and a railway line, with the main stand's red seats, a black-and-white striped stand, white roofs and floodlight masts, Grimsby Dock Tower and Minster by the Humber with a trawler and a pier behind, a fisherman mascot with a black-and-white scarf waving a flag and holding a haddock, a vintage football, a black-and-white scarf, a navy GTFC 1878 crest with a fish, and a banner reading COME ON YOU MARINERS!",
     colors: {
       primary: "#f3efe4",
       deep: "#14161f",
