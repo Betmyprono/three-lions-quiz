@@ -3368,7 +3368,7 @@ export const quizzes = [
       { value: "1902", label: "Founded" },
     ],
     imageAlt:
-      "Retro poster of a football and a red, black and white scarf in front of a small floodlit non-league ground with a covered stand, a clubhouse and players in red shirts, with red-brick terraced houses and Gorton Monastery on the hill under a warm evening sky",
+      "Retro poster of the red Abbey Hey F.C. stand at the Abbey Stadium with white seats spelling ABBEY, a ball, a red, black and white scarf and a smiling fan with a mug of tea in front, with the red clubhouse, a red double-decker bus, red-brick terraces, Gorton Monastery and the Manchester skyline behind, under a banner that reads Come on you Red Rebels",
     colors: {
       primary: "#d9232e",
       deep: "#1c0709",
