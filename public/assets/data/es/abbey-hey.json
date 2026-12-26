@@ -1,0 +1,694 @@
+{
+  "id": "abbey-hey",
+  "questions": [
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿Cuál es el apodo del Abbey Hey?",
+      "options": [
+        "The Red Rebels",
+        "The Robins",
+        "The Bantams",
+        "The Brewers"
+      ],
+      "answer": 0,
+      "fact": "Al Abbey Hey se le conoce como \"The Red Rebels\". Sus colores oficiales en casa son camiseta roja, pantalón negro y medias blancas."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué año se fundó el Abbey Hey FC?",
+      "options": [
+        "1921",
+        "1935",
+        "1888",
+        "1902"
+      ],
+      "answer": 3,
+      "fact": "El club se fundó en 1902 en el barrio de Abbey Hey, en Gorton, a unas tres millas del centro de Mánchester."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 1,
+      "q": "¿En qué zona de Mánchester está el Abbey Hey?",
+      "options": [
+        "Stockport",
+        "Salford",
+        "Gorton",
+        "Wythenshawe"
+      ],
+      "answer": 2,
+      "fact": "Abbey Hey es un barrio de Gorton, en el este de Mánchester."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 3,
+      "q": "¿Qué significaban las siglas W.M.C. en el nombre original del club, Abbey Hey W.M.C.?",
+      "options": [
+        "Wholesale Market Company",
+        "Working Men's Club (club de trabajadores)",
+        "West Manchester College",
+        "Wanderers' Match Club"
+      ],
+      "answer": 1,
+      "fact": "El club nació en 1902 como Abbey Hey W.M.C., el equipo del club de trabajadores (Working Men's Club) de Abbey Hey."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿Cuáles son los colores oficiales del Abbey Hey en casa?",
+      "options": [
+        "Todo blanco",
+        "Camiseta roja, pantalón negro y medias blancas",
+        "Camiseta granate, pantalón azul y medias granates",
+        "Camiseta a rayas blancas y negras, pantalón negro y medias blancas"
+      ],
+      "answer": 1,
+      "fact": "Los colores oficiales del Abbey Hey son camiseta roja, pantalón negro y medias blancas, con equipación amarilla para el portero."
+    },
+    {
+      "theme": "Identidad del club",
+      "level": 2,
+      "q": "¿A qué distancia aproximada está Abbey Hey del centro de Mánchester?",
+      "options": [
+        "A 3 millas",
+        "A 7 millas",
+        "A 12 millas",
+        "A 1 milla"
+      ],
+      "answer": 0,
+      "fact": "El club está en Abbey Hey, Gorton, a unas tres millas del centro de Mánchester."
+    },
+    {
+      "theme": "Orígenes",
+      "level": 1,
+      "q": "¿En qué ligas empezaron los primeros equipos del Abbey Hey?",
+      "options": [
+        "Lancashire Combination",
+        "Cheshire League",
+        "La Football League",
+        "Ligas dominicales de iglesia"
+      ],
+      "answer": 3,
+      "fact": "El Abbey Hey empezó en las ligas dominicales de iglesia (Church Sunday Leagues) antes de subir por las ligas amateur de Mánchester."
+    },
+    {
+      "theme": "Orígenes",
+      "level": 2,
+      "q": "¿De qué departamento de ingeniería llegaron jugadores al Abbey Hey en los años 60 que ayudaron a crecer al club?",
+      "options": [
+        "Crossley Motors",
+        "Beyer Peacock",
+        "Admiralty Gunning Engineering Department (AGED)",
+        "English Steel"
+      ],
+      "answer": 2,
+      "fact": "El club despuntó en los años 60 tras incorporar a jugadores del Admiralty Gunning Engineering Department (AGED) después de su cierre."
+    },
+    {
+      "theme": "Orígenes",
+      "level": 2,
+      "q": "¿Qué entrenador llevó al Abbey Hey a grandes éxitos en los años 60?",
+      "options": [
+        "Terry Hincks",
+        "Barrie Walker",
+        "Ken Brown",
+        "Jim Clark"
+      ],
+      "answer": 2,
+      "fact": "Con Ken Brown como entrenador, el Abbey Hey logró grandes éxitos antes de entrar en la Manchester League."
+    },
+    {
+      "theme": "Orígenes",
+      "level": 3,
+      "q": "¿En qué temporada ganó el Abbey Hey la Manchester Amateur League?",
+      "options": [
+        "1960–61",
+        "1964–65",
+        "1972–73",
+        "1954–55"
+      ],
+      "answer": 1,
+      "fact": "El Abbey Hey fue campeón de la Manchester Amateur League en 1964–65."
+    },
+    {
+      "theme": "Orígenes",
+      "level": 3,
+      "q": "¿Cuántas veces ganó el Abbey Hey la South East Lancs League?",
+      "options": [
+        "Dos veces",
+        "Tres veces",
+        "Cinco veces",
+        "Una vez"
+      ],
+      "answer": 0,
+      "fact": "El Abbey Hey ganó la South East Lancs League en 1966–67 y 1968–69, y su League Shield en 1965–66."
+    },
+    {
+      "theme": "Orígenes",
+      "level": 3,
+      "q": "¿En qué temporada ganó el Abbey Hey la Division One South de la Manchester League?",
+      "options": [
+        "1975–76",
+        "1981–82",
+        "1968–69",
+        "1970–71"
+      ],
+      "answer": 3,
+      "fact": "El Abbey Hey ganó la Division One en 1970–71 y subió a la Premier Division al final de la temporada 1971–72."
+    },
+    {
+      "theme": "Orígenes",
+      "level": 3,
+      "q": "¿En qué temporada ganó el Abbey Hey la Premier Division de la Manchester League por primera vez?",
+      "options": [
+        "1988–89",
+        "1993–94",
+        "1976–77",
+        "1981–82"
+      ],
+      "answer": 3,
+      "fact": "El primero de los cinco títulos de Premier Division de la Manchester League del Abbey Hey llegó en 1981–82."
+    },
+    {
+      "theme": "Orígenes",
+      "level": 2,
+      "q": "¿Cuántas veces ganó el Abbey Hey la Premier Division de la Manchester League?",
+      "options": [
+        "Tres",
+        "Cuatro",
+        "Cinco",
+        "Dos"
+      ],
+      "answer": 2,
+      "fact": "El Abbey Hey ganó la Premier Division cinco veces: en 1981–82, 1988–89, 1990–91, 1993–94 y 1994–95."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿Cómo se llama el estadio del Abbey Hey?",
+      "options": [
+        "The Red Rebels Arena",
+        "The Abbey Stadium",
+        "Abbey Park",
+        "Goredale Park"
+      ],
+      "answer": 1,
+      "fact": "El Abbey Hey juega en The Abbey Stadium, en Goredale Avenue, Gorton."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 1,
+      "q": "¿En qué año se mudó el Abbey Hey al Abbey Stadium?",
+      "options": [
+        "1984",
+        "1998",
+        "1974",
+        "1978"
+      ],
+      "answer": 0,
+      "fact": "El Abbey Hey compró el terreno de Goredale Avenue e inauguró el Abbey Stadium en 1984. Los socios hicieron la mayor parte de las obras."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿A qué antigua empresa pertenecía el terreno del Abbey Stadium que compró el club?",
+      "options": [
+        "Crossley Motors",
+        "Beyer Peacock",
+        "English Steel",
+        "Ferranti"
+      ],
+      "answer": 0,
+      "fact": "El club compró en 1984 el terreno abandonado de Crossley Motors en Goredale Avenue y lo convirtió en su casa definitiva."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 2,
+      "q": "¿Dónde jugó el Abbey Hey dos temporadas mientras construía el Abbey Stadium?",
+      "options": [
+        "St Werburghs Road",
+        "Godfrey's",
+        "Maine Road",
+        "El campo de English Steel"
+      ],
+      "answer": 3,
+      "fact": "Después de 18 años en el campo de Godfrey Erman, el Abbey Hey pasó dos temporadas en el campo de English Steel mientras compraba y construía en Goredale Avenue."
+    },
+    {
+      "theme": "Estadio y afición",
+      "level": 3,
+      "q": "¿Cómo se llamaba el concejal que dio nombre al campo del Abbey Hey durante unos 18 años?",
+      "options": [
+        "Ken Brown",
+        "Jim Clark",
+        "Godfrey Erman",
+        "Arthur Crossley"
+      ],
+      "answer": 2,
+      "fact": "El campo llevaba el nombre del concejal Godfrey Erman, y la afición lo llamaba simplemente \"Godfrey's\"."
+    },
+    {
+      "theme": "Récords",
+      "level": 1,
+      "q": "¿Cuál es el récord de asistencia del Abbey Hey?",
+      "options": [
+        "3,500",
+        "1,461",
+        "904",
+        "2,107"
+      ],
+      "answer": 1,
+      "fact": "Las 1,461 personas del récord acudieron al Abbey Stadium a un partido contra el FC United of Manchester en 2006–07."
+    },
+    {
+      "theme": "Récords",
+      "level": 2,
+      "q": "¿Contra qué club logró el Abbey Hey su récord de 1,461 espectadores?",
+      "options": [
+        "Stockport Town",
+        "FC United of Manchester",
+        "Altrincham",
+        "Maine Road"
+      ],
+      "answer": 1,
+      "fact": "Las 1,461 personas del récord vieron al Abbey Hey contra el FC United of Manchester en el Abbey Stadium en la temporada 2006–07."
+    },
+    {
+      "theme": "Récords",
+      "level": 2,
+      "q": "¿Cuál es la mejor actuación del Abbey Hey en la FA Cup?",
+      "options": [
+        "Segunda ronda de clasificación",
+        "Primera ronda",
+        "Cuarta ronda de clasificación",
+        "Segunda ronda"
+      ],
+      "answer": 0,
+      "fact": "El Abbey Hey ha llegado dos veces a la segunda ronda de clasificación, en 2012–13 y 2015–16."
+    },
+    {
+      "theme": "Récords",
+      "level": 2,
+      "q": "¿Qué club ganó 6–0 al Abbey Hey en la segunda ronda de clasificación de la FA Cup 2012–13?",
+      "options": [
+        "Ashton United",
+        "Altrincham",
+        "Sheffield",
+        "FC Halifax Town"
+      ],
+      "answer": 3,
+      "fact": "Tras ganar al St Helens Town, al Sheffield y al Atherton Collieries, el Abbey Hey perdió 0–6 en casa del FC Halifax Town en 2012–13."
+    },
+    {
+      "theme": "Récords",
+      "level": 3,
+      "q": "¿Qué club eliminó al Abbey Hey en la segunda ronda de clasificación de la FA Cup 2015–16?",
+      "options": [
+        "Warrington Town",
+        "Thackley",
+        "Ashton United",
+        "FC Halifax Town"
+      ],
+      "answer": 2,
+      "fact": "El Abbey Hey ganó al Worksop Town, al Warrington Town y al Thackley antes de perder 0–5 en casa contra el Ashton United en la segunda ronda de clasificación."
+    },
+    {
+      "theme": "Récords",
+      "level": 1,
+      "q": "¿Cuál es la mejor actuación del Abbey Hey en la FA Vase?",
+      "options": [
+        "Cuarta ronda",
+        "Segunda ronda",
+        "Quinta ronda",
+        "Cuartos de final"
+      ],
+      "answer": 2,
+      "fact": "El Abbey Hey llegó a la quinta ronda de la FA Vase en 2021–22, donde perdió 0–3 en casa del Loughborough Students."
+    },
+    {
+      "theme": "Récords",
+      "level": 3,
+      "q": "¿Cuántos goles marcó el Abbey Hey en la liga en la temporada 2021–22?",
+      "options": [
+        "94",
+        "102",
+        "110",
+        "82"
+      ],
+      "answer": 1,
+      "fact": "El Abbey Hey marcó 102 goles en 38 partidos de liga en 2021–22 y acabó cuarto con 84 puntos."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 1,
+      "q": "¿Qué trofeo ganó el Abbey Hey en 2009–10, aunque descendió de la Premier Division?",
+      "options": [
+        "Copa Challenge de la NWCFL",
+        "FA Vase",
+        "Manchester Premier Cup",
+        "FA Cup"
+      ],
+      "answer": 0,
+      "fact": "El Abbey Hey levantó la Vodkat League Challenge Cup en 2009–10, la misma temporada en que acabó último de la Premier Division."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 1,
+      "q": "¿A qué club ganó el Abbey Hey 3–0 en la final de la Challenge Cup de la NWCFL 2009–10?",
+      "options": [
+        "New Mills",
+        "Fleetwood Freeport",
+        "Formby",
+        "Winsford United"
+      ],
+      "answer": 3,
+      "fact": "El Abbey Hey ganó 3–0 al Winsford United para conquistar la Challenge Cup de 2009–10."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 1,
+      "q": "¿En qué copa nacional llegó el Abbey Hey a la quinta ronda en 2021–22?",
+      "options": [
+        "FA Cup",
+        "FA Trophy",
+        "League Cup",
+        "FA Vase"
+      ],
+      "answer": 3,
+      "fact": "El Abbey Hey llegó a la quinta ronda de la FA Vase en 2021–22, uno de los dos únicos clubes de la NWCFL que lo lograron."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 2,
+      "q": "¿Qué club acabó con la andadura del Abbey Hey en la FA Vase 2021–22 con un 3–0 en la quinta ronda?",
+      "options": [
+        "AFC Liverpool",
+        "Carlisle City",
+        "Loughborough Students",
+        "Bury AFC"
+      ],
+      "answer": 2,
+      "fact": "El Loughborough Students ganó 3–0 al Abbey Hey en la quinta ronda y luego llegó a las semifinales."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 2,
+      "q": "¿A qué club ganó el Abbey Hey 4–1 en la tercera ronda de la FA Vase 2021–22?",
+      "options": [
+        "Hall Road Rangers",
+        "Bury AFC",
+        "AFC Liverpool",
+        "Thackley"
+      ],
+      "answer": 1,
+      "fact": "El Abbey Hey ganó 4–1 al Bury AFC en el Abbey Stadium en la tercera ronda de la FA Vase 2021–22."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 3,
+      "q": "¿Cómo superó el Abbey Hey al AFC Liverpool en la cuarta ronda de la FA Vase 2021–22?",
+      "options": [
+        "Ganó 6–5 en los penaltis tras un 2–2",
+        "Ganó 3–1 en la prórroga",
+        "Ganó 2–0",
+        "Ganó en el partido de desempate"
+      ],
+      "answer": 0,
+      "fact": "El partido de cuarta ronda en el Abbey Stadium acabó 2–2 y el Abbey Hey ganó la tanda de penaltis por 6–5."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 3,
+      "q": "¿A qué club ganó el Abbey Hey 1–0 a domicilio en la segunda ronda de la FA Vase 2021–22?",
+      "options": [
+        "Carlisle City",
+        "Bury AFC",
+        "Parkgate",
+        "Hall Road Rangers"
+      ],
+      "answer": 0,
+      "fact": "El Abbey Hey ganó 1–0 en casa del Carlisle City en la segunda ronda de la FA Vase 2021–22."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 2,
+      "q": "¿Contra qué club empezó el Abbey Hey su camino en la FA Vase 2021–22 con un 1–0 en casa?",
+      "options": [
+        "Hall Road Rangers",
+        "Parkgate",
+        "Sandbach United",
+        "Ashton Athletic"
+      ],
+      "answer": 3,
+      "fact": "El Abbey Hey ganó 1–0 al Ashton Athletic en la primera ronda de clasificación en el Abbey Stadium."
+    },
+    {
+      "theme": "Gloria en las copas",
+      "level": 3,
+      "q": "¿Cuál fue el resultado cuando el Abbey Hey ganó al Parkgate en la primera ronda de la FA Vase 2021–22?",
+      "options": [
+        "2–1",
+        "5–2",
+        "6–0",
+        "3–0"
+      ],
+      "answer": 2,
+      "fact": "El Abbey Hey ganó 6–0 al Parkgate en casa en la primera ronda de la FA Vase 2021–22."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué delantero que jugó en la Football League con el Oldham Athletic y el Oxford United pasó por el Abbey Hey en 2019–20?",
+      "options": [
+        "Chris Killen",
+        "Deane Smalley",
+        "Tom Pope",
+        "Danny Whitaker"
+      ],
+      "answer": 1,
+      "fact": "Deane Smalley, que también jugó en el Oldham Athletic, el Oxford United y el Plymouth Argyle, defendió la camiseta del Abbey Hey en 2019–20."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿De qué delantero del Manchester City son hermanos Rafael y Augustin, que jugaron en el Abbey Hey en 2022–23?",
+      "options": [
+        "Gabriel Jesus",
+        "Julián Álvarez",
+        "Erling Haaland",
+        "Sergio Agüero"
+      ],
+      "answer": 1,
+      "fact": "Rafael y Augustin son hermanos del delantero del Manchester City y de Argentina Julián Álvarez; ambos jugaron en el Abbey Hey en 2022–23."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué entrenador dirigió al Abbey Hey durante 18 años hasta 2002?",
+      "options": [
+        "Jim Clark",
+        "Ken Brown",
+        "Terry Hincks",
+        "Barrie Walker"
+      ],
+      "answer": 0,
+      "fact": "La etapa de 18 años de Jim Clark terminó en 2002. Con él, el Abbey Hey ganó cinco veces la Premier Division de la Manchester League."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué entrenador llegó durante la temporada 2009–10 y llevó al Abbey Hey a la Challenge Cup?",
+      "options": [
+        "Jim Clark",
+        "Tony Hancock",
+        "Matty German",
+        "Barrie Walker"
+      ],
+      "answer": 3,
+      "fact": "Barrie Walker y Andrew Harris impulsaron la recuperación del club; la temporada 2009–10 acabó con la Challenge Cup tras ganar 3–0 al Winsford United."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Quién dirigió al Abbey Hey durante su camino en la FA Vase de 2021–22 antes de pasar a coordinar el fútbol base?",
+      "options": [
+        "Chris Baguley",
+        "Jim Vince",
+        "Terry Hincks",
+        "Rob Byrne"
+      ],
+      "answer": 2,
+      "fact": "Terry Hincks dirigió al Abbey Hey en la FA Vase de 2021–22. Dejó el primer equipo al final de 2022–23 y se quedó en el club para coordinar el fútbol base."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 3,
+      "q": "¿Qué hermanos fueron nombrados entrenadores del Abbey Hey en mayo de 2023?",
+      "options": [
+        "Ken y Jim Brown",
+        "Barrie y Andrew Walker",
+        "Chris y Jamie Baguley",
+        "Rafael y Augustin Álvarez"
+      ],
+      "answer": 2,
+      "fact": "Chris y Jamie Baguley fueron nombrados el 6 de mayo de 2023 a recomendación del entrenador saliente Terry Hincks y su ayudante Chris Woods."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué secretario del Abbey Hey recibió una BEM en los honores de cumpleaños del Rey de 2023?",
+      "options": [
+        "Paul Lawler",
+        "Tony MacAllister",
+        "Terry Hincks",
+        "Jason Dunford"
+      ],
+      "answer": 1,
+      "fact": "El secretario del club y exmiembro del comité de la NWCFL Tony MacAllister recibió la Medalla del Imperio Británico por su labor benéfica y sus servicios al fútbol."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 2,
+      "q": "¿Qué actor, famoso por interpretar al inspector Morse, nació en Gorton?",
+      "options": [
+        "John Thaw",
+        "David Jason",
+        "Tom Baker",
+        "Bernard Hill"
+      ],
+      "answer": 0,
+      "fact": "John Thaw, el actor que dio vida al inspector Morse, nació en West Gorton en 1942."
+    },
+    {
+      "theme": "Leyendas",
+      "level": 1,
+      "q": "¿Qué club, fundado en Gorton en 1880 como St Mark's (West Gorton), es un vecino ilustre del Abbey Hey?",
+      "options": [
+        "Manchester United",
+        "Stockport County",
+        "Oldham Athletic",
+        "Manchester City"
+      ],
+      "answer": 3,
+      "fact": "El Manchester City se fundó como St Mark's (West Gorton) en 1880, en la misma zona del este de Mánchester que el Abbey Hey."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 1,
+      "q": "¿En qué liga juega hoy el Abbey Hey?",
+      "options": [
+        "Premier Division de la Northern Premier League",
+        "Premier Division de la Manchester League",
+        "National League North",
+        "Premier Division de la North West Counties League"
+      ],
+      "answer": 3,
+      "fact": "El Abbey Hey juega en la Premier Division de la North West Counties League, en el escalón 5 de la pirámide del fútbol inglés."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿En qué año entró el Abbey Hey en la North West Counties League?",
+      "options": [
+        "2013",
+        "1989",
+        "1998",
+        "2005"
+      ],
+      "answer": 2,
+      "fact": "El Abbey Hey fue admitido en la North West Counties League en 1998 y empezó en la Division Two en 1998–99."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿A qué club ganó el Abbey Hey 3–2 a domicilio para sellar el ascenso desde la Division Two en 1998–99?",
+      "options": [
+        "New Mills",
+        "Darwen",
+        "Fleetwood Freeport",
+        "Formby"
+      ],
+      "answer": 1,
+      "fact": "Un 3–2 en casa del Darwen aseguró el ascenso a la Division One en la primera temporada del Abbey Hey en la NWCFL; acabaron subcampeones por detrás del Fleetwood Freeport."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué club acabó por delante del Abbey Hey en la Division One en 2012–13?",
+      "options": [
+        "Formby",
+        "Fleetwood Freeport",
+        "New Mills",
+        "West Didsbury & Chorlton"
+      ],
+      "answer": 0,
+      "fact": "El Abbey Hey fue subcampeón por detrás del Formby en 2012–13 con 81 puntos y subió a la Premier Division."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿En qué temporada descendió el Abbey Hey de la Premier Division por segunda vez?",
+      "options": [
+        "2018–19",
+        "2023–24",
+        "2009–10",
+        "2012–13"
+      ],
+      "answer": 0,
+      "fact": "El Abbey Hey acabó último de la Premier Division en 2018–19 y bajó a la Division One South."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Qué club ganó 1–0 al Abbey Hey en la semifinal del play-off de ascenso de 2021–22?",
+      "options": [
+        "West Didsbury & Chorlton",
+        "Stockport Town",
+        "Sandbach United",
+        "New Mills"
+      ],
+      "answer": 3,
+      "fact": "El Abbey Hey acabó cuarto en 2021–22 y perdió 1–0 en casa del New Mills en la semifinal del play-off."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 2,
+      "q": "¿A qué club ganó el Abbey Hey 3–1 en la semifinal del play-off de 2023–24?",
+      "options": [
+        "New Mills",
+        "Prestwich Heys",
+        "Sandbach United",
+        "Stockport Town"
+      ],
+      "answer": 2,
+      "fact": "El Abbey Hey ganó 3–1 en casa del Sandbach United en la semifinal y luego al Stockport Town en la final."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿Cómo ganó el Abbey Hey la final del play-off de 2023–24 contra el Stockport Town?",
+      "options": [
+        "5–3 en los penaltis tras un 2–2",
+        "4–1 en los penaltis tras un 1–1",
+        "2–1 en la prórroga",
+        "1–0"
+      ],
+      "answer": 1,
+      "fact": "Rhys Clooney empató después del gol inicial de Danny McLoughlin y el Abbey Hey ganó 4–1 en los penaltis ante 904 aficionados en el Abbey Stadium."
+    },
+    {
+      "theme": "Era moderna",
+      "level": 3,
+      "q": "¿En qué puesto acabó el Abbey Hey en la Premier Division de la North West Counties League en 2025–26?",
+      "options": [
+        "13.º",
+        "21.º",
+        "10.º",
+        "18.º"
+      ],
+      "answer": 1,
+      "fact": "El Abbey Hey acabó 13.º en 2024–25, su primera temporada de vuelta en la Premier Division, y 21.º de 24 en 2025–26."
+    }
+  ]
+}

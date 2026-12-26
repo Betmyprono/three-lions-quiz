@@ -6,7 +6,7 @@ export const site = {
   shortName: "Three Lions Quiz",
   tagline: "The England football quiz",
   description:
-    "One hundred and twenty fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, three amateur clubs, twenty-three European giants from seven countries and a Football culture quiz on Boxing Day. 6308 questions, four formats and four ways to play.",
+    "One hundred and twenty-one fan-made football quizzes: England, twenty Premier League clubs, twenty-four Championship clubs, twenty-four League One clubs, twenty-four League Two clubs, four amateur clubs, twenty-three European giants from seven countries and a Football culture quiz on Boxing Day. 6361 questions, four formats and four ways to play.",
   url: "https://betmyprono.github.io",
   // The Cloudflare Worker on Freebuff serves rooms, visits and analytics.
   apiBase: "https://football-quizz-threelions.freebuff.site",
@@ -3344,6 +3344,40 @@ export const quizzes = [
     },
     footerName: "Heaton Stannington FC",
     song: "Blaydon Races",
+  },
+  {
+    slug: "abbey-hey",
+    category: "amateur-club",
+    navLabel: "Abbey Hey",
+    badge: "Abbey Hey FC",
+    cardTitle: "The ultimate Abbey Hey quiz",
+    heroTop: "The ultimate quiz",
+    heroAccent: "for Abbey Hey",
+    since: "1902",
+    kicker: "Since 1902 · 53 questions",
+    shortLead:
+      "From Gorton to the Abbey Stadium: 53 questions on the Red Rebels' five Manchester League titles, their 2021–22 FA Vase run and the 2024 play-off drama.",
+    lead:
+      "From 1902 to today: <strong>53 questions</strong> to find out if you really know Abbey Hey FC. Play solo, in a duel, with 3 or 4 mates in Multi, or open an online room and play from your own phones.",
+    cta: "the Abbey Hey quiz",
+    scribble: "Come on you Red Rebels!",
+    posterTag: "100% red, black & white",
+    posterStamp: "EST. 1902 · GORTON, MANCHESTER",
+    heroStats: [
+      { value: "1,461", label: "Record crowd" },
+      { value: "1902", label: "Founded" },
+    ],
+    imageAlt:
+      "Retro poster of a football and a red, black and white scarf in front of a small floodlit non-league ground with a covered stand, a clubhouse and players in red shirts, with red-brick terraced houses and Gorton Monastery on the hill under a warm evening sky",
+    colors: {
+      primary: "#d9232e",
+      deep: "#1c0709",
+      accent: "#f2c14e",
+      hi: "#ff9a9e",
+      on: "#ffffff",
+    },
+    footerName: "Abbey Hey FC",
+    song: "Come On You Red Rebels",
   },
   {
     slug: "barcelona",

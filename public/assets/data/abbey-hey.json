@@ -1,0 +1,694 @@
+{
+  "id": "abbey-hey",
+  "questions": [
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "What is Abbey Hey's nickname?",
+      "options": [
+        "The Red Rebels",
+        "The Robins",
+        "The Bantams",
+        "The Brewers"
+      ],
+      "answer": 0,
+      "fact": "Abbey Hey are known as \"The Red Rebels\". Their registered home colours are red shirts, black shorts and white socks."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which year was Abbey Hey FC founded?",
+      "options": [
+        "1921",
+        "1935",
+        "1888",
+        "1902"
+      ],
+      "answer": 3,
+      "fact": "The club was formed in 1902 in the Abbey Hey district of Gorton, around three miles from Manchester city centre."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 1,
+      "q": "In which area of Manchester is Abbey Hey based?",
+      "options": [
+        "Stockport",
+        "Salford",
+        "Gorton",
+        "Wythenshawe"
+      ],
+      "answer": 2,
+      "fact": "Abbey Hey is an area of Gorton, in east Manchester."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 3,
+      "q": "What did the initials W.M.C. stand for in Abbey Hey's original name, Abbey Hey W.M.C.?",
+      "options": [
+        "Wholesale Market Company",
+        "Working Men's Club",
+        "West Manchester College",
+        "Wanderers' Match Club"
+      ],
+      "answer": 1,
+      "fact": "The club was established in 1902 as Abbey Hey W.M.C., the football team of the Abbey Hey Working Men's Club."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "What are Abbey Hey's registered home colours?",
+      "options": [
+        "All white",
+        "Red shirts, black shorts and white socks",
+        "Claret shirts, blue shorts and claret socks",
+        "Black-and-white striped shirts, black shorts and white socks"
+      ],
+      "answer": 1,
+      "fact": "Abbey Hey's registered colours are red shirts, black shorts and white socks, with a yellow kit for the goalkeeper."
+    },
+    {
+      "theme": "Club Identity",
+      "level": 2,
+      "q": "About how far is Abbey Hey from Manchester city centre?",
+      "options": [
+        "About 3 miles",
+        "About 7 miles",
+        "About 12 miles",
+        "About 1 mile"
+      ],
+      "answer": 0,
+      "fact": "The club is based in Abbey Hey, Gorton, around three miles from the centre of Manchester."
+    },
+    {
+      "theme": "Origins",
+      "level": 1,
+      "q": "In which leagues did Abbey Hey's early teams start out?",
+      "options": [
+        "Lancashire Combination",
+        "Cheshire League",
+        "The Football League",
+        "Church Sunday Leagues"
+      ],
+      "answer": 3,
+      "fact": "Abbey Hey started in the Church Sunday Leagues before moving up through the Manchester Amateur Leagues."
+    },
+    {
+      "theme": "Origins",
+      "level": 2,
+      "q": "Players from which engineering department joined Abbey Hey in the 1960s and helped the club grow?",
+      "options": [
+        "Crossley Motors",
+        "Beyer Peacock",
+        "Admiralty Gunning Engineering Department (AGED)",
+        "English Steel"
+      ],
+      "answer": 2,
+      "fact": "The club came into its own in the 1960s after taking in players from the Admiralty Gunning Engineering Department (AGED) following its closure."
+    },
+    {
+      "theme": "Origins",
+      "level": 2,
+      "q": "Which manager led Abbey Hey to considerable success in the 1960s?",
+      "options": [
+        "Terry Hincks",
+        "Barrie Walker",
+        "Ken Brown",
+        "Jim Clark"
+      ],
+      "answer": 2,
+      "fact": "Under manager Ken Brown, Abbey Hey enjoyed considerable success before the club joined the Manchester League."
+    },
+    {
+      "theme": "Origins",
+      "level": 3,
+      "q": "In which season did Abbey Hey win the Manchester Amateur League?",
+      "options": [
+        "1960–61",
+        "1964–65",
+        "1972–73",
+        "1954–55"
+      ],
+      "answer": 1,
+      "fact": "Abbey Hey were Manchester Amateur League champions in 1964–65."
+    },
+    {
+      "theme": "Origins",
+      "level": 3,
+      "q": "How many times did Abbey Hey win the South East Lancs League?",
+      "options": [
+        "Twice",
+        "Three times",
+        "Five times",
+        "Once"
+      ],
+      "answer": 0,
+      "fact": "Abbey Hey won the South East Lancs League in 1966–67 and 1968–69, and lifted its League Shield in 1965–66."
+    },
+    {
+      "theme": "Origins",
+      "level": 3,
+      "q": "In which season did Abbey Hey win the Manchester League Division One South?",
+      "options": [
+        "1975–76",
+        "1981–82",
+        "1968–69",
+        "1970–71"
+      ],
+      "answer": 3,
+      "fact": "Abbey Hey won Division One in 1970–71 and went up to the Premier Division at the end of the 1971–72 season."
+    },
+    {
+      "theme": "Origins",
+      "level": 3,
+      "q": "In which season did Abbey Hey win the Manchester League Premier Division for the first time?",
+      "options": [
+        "1988–89",
+        "1993–94",
+        "1976–77",
+        "1981–82"
+      ],
+      "answer": 3,
+      "fact": "The first of Abbey Hey's five Manchester League Premier Division titles came in 1981–82."
+    },
+    {
+      "theme": "Origins",
+      "level": 2,
+      "q": "How many times did Abbey Hey win the Manchester League Premier Division?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Two"
+      ],
+      "answer": 2,
+      "fact": "Abbey Hey won the Premier Division five times: in 1981–82, 1988–89, 1990–91, 1993–94 and 1994–95."
+    },
+    {
+      "theme": "Grounds & Fans",
+      "level": 1,
+      "q": "What is the name of Abbey Hey's home ground?",
+      "options": [
+        "The Red Rebels Arena",
+        "The Abbey Stadium",
+        "Abbey Park",
+        "Goredale Park"
+      ],
+      "answer": 1,
+      "fact": "Abbey Hey play at The Abbey Stadium on Goredale Avenue in Gorton."
+    },
+    {
+      "theme": "Grounds & Fans",
+      "level": 1,
+      "q": "In which year did Abbey Hey move into the Abbey Stadium?",
+      "options": [
+        "1984",
+        "1998",
+        "1974",
+        "1978"
+      ],
+      "answer": 0,
+      "fact": "Abbey Hey bought land on Goredale Avenue and opened the Abbey Stadium in 1984. Members did most of the building work themselves."
+    },
+    {
+      "theme": "Grounds & Fans",
+      "level": 2,
+      "q": "Abbey Hey bought the Abbey Stadium site from which former company?",
+      "options": [
+        "Crossley Motors",
+        "Beyer Peacock",
+        "English Steel",
+        "Ferranti"
+      ],
+      "answer": 0,
+      "fact": "The club purchased the disused Crossley Motors ground on Goredale Avenue in 1984 and turned it into their permanent home."
+    },
+    {
+      "theme": "Grounds & Fans",
+      "level": 2,
+      "q": "Where did Abbey Hey play for two seasons while they built the Abbey Stadium?",
+      "options": [
+        "St Werburghs Road",
+        "Godfrey's",
+        "Maine Road",
+        "The English Steel ground"
+      ],
+      "answer": 3,
+      "fact": "After 18 years at Godfrey Erman's ground, Abbey Hey spent two seasons at the English Steel ground while buying and building at Goredale Avenue."
+    },
+    {
+      "theme": "Grounds & Fans",
+      "level": 3,
+      "q": "For about 18 years Abbey Hey played at a ground named after which local councillor?",
+      "options": [
+        "Ken Brown",
+        "Jim Clark",
+        "Godfrey Erman",
+        "Arthur Crossley"
+      ],
+      "answer": 2,
+      "fact": "The ground was named after councillor Godfrey Erman, and supporters knew it simply as \"Godfrey's\"."
+    },
+    {
+      "theme": "Records",
+      "level": 1,
+      "q": "What is Abbey Hey's record attendance?",
+      "options": [
+        "3,500",
+        "1,461",
+        "904",
+        "2,107"
+      ],
+      "answer": 1,
+      "fact": "The record crowd of 1,461 came to the Abbey Stadium for a game against FC United of Manchester in 2006–07."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Against which club did Abbey Hey set their record attendance of 1,461?",
+      "options": [
+        "Stockport Town",
+        "FC United of Manchester",
+        "Altrincham",
+        "Maine Road"
+      ],
+      "answer": 1,
+      "fact": "The record crowd of 1,461 watched Abbey Hey play FC United of Manchester at the Abbey Stadium in the 2006–07 season."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "What is Abbey Hey's best performance in the FA Cup?",
+      "options": [
+        "Second qualifying round",
+        "First round proper",
+        "Fourth qualifying round",
+        "Second round proper"
+      ],
+      "answer": 0,
+      "fact": "Abbey Hey have reached the second qualifying round twice, in 2012–13 and 2015–16."
+    },
+    {
+      "theme": "Records",
+      "level": 2,
+      "q": "Which club beat Abbey Hey 6–0 in the second qualifying round of the 2012–13 FA Cup?",
+      "options": [
+        "Ashton United",
+        "Altrincham",
+        "Sheffield",
+        "FC Halifax Town"
+      ],
+      "answer": 3,
+      "fact": "After wins over St Helens Town, Sheffield and Atherton Collieries, Abbey Hey lost 0–6 at FC Halifax Town in 2012–13."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "Which club knocked Abbey Hey out in the second qualifying round of the 2015–16 FA Cup?",
+      "options": [
+        "Warrington Town",
+        "Thackley",
+        "Ashton United",
+        "FC Halifax Town"
+      ],
+      "answer": 2,
+      "fact": "Abbey Hey beat Worksop Town, Warrington Town and Thackley before losing 0–5 at home to Ashton United in the second qualifying round."
+    },
+    {
+      "theme": "Records",
+      "level": 1,
+      "q": "What is Abbey Hey's best performance in the FA Vase?",
+      "options": [
+        "Fourth round",
+        "Second round",
+        "Fifth round",
+        "Quarter-final"
+      ],
+      "answer": 2,
+      "fact": "Abbey Hey reached the fifth round of the FA Vase in 2021–22, where they lost 0–3 at Loughborough Students."
+    },
+    {
+      "theme": "Records",
+      "level": 3,
+      "q": "How many league goals did Abbey Hey score in the 2021–22 season?",
+      "options": [
+        "94",
+        "102",
+        "110",
+        "82"
+      ],
+      "answer": 1,
+      "fact": "Abbey Hey scored 102 goals in 38 league games in 2021–22 and finished fourth with 84 points."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which trophy did Abbey Hey win in 2009–10, despite being relegated from the Premier Division?",
+      "options": [
+        "NWCFL Challenge Cup",
+        "FA Vase",
+        "Manchester Premier Cup",
+        "FA Cup"
+      ],
+      "answer": 0,
+      "fact": "Abbey Hey lifted the Vodkat League Challenge Cup in 2009–10, the same season they finished bottom of the Premier Division."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "Which club did Abbey Hey beat 3–0 in the 2009–10 NWCFL Challenge Cup final?",
+      "options": [
+        "New Mills",
+        "Fleetwood Freeport",
+        "Formby",
+        "Winsford United"
+      ],
+      "answer": 3,
+      "fact": "Abbey Hey beat Winsford United 3–0 to win the 2009–10 Challenge Cup."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 1,
+      "q": "In which national cup did Abbey Hey reach the fifth round in 2021–22?",
+      "options": [
+        "FA Cup",
+        "FA Trophy",
+        "League Cup",
+        "FA Vase"
+      ],
+      "answer": 3,
+      "fact": "Abbey Hey reached the fifth round of the FA Vase in 2021–22, one of only two NWCFL clubs to get that far."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club ended Abbey Hey's 2021–22 FA Vase run with a 3–0 win in the fifth round?",
+      "options": [
+        "AFC Liverpool",
+        "Carlisle City",
+        "Loughborough Students",
+        "Bury AFC"
+      ],
+      "answer": 2,
+      "fact": "Loughborough Students beat Abbey Hey 3–0 in the fifth round and went on to reach the semi-finals."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Which club did Abbey Hey beat 4–1 in the third round of the 2021–22 FA Vase?",
+      "options": [
+        "Hall Road Rangers",
+        "Bury AFC",
+        "AFC Liverpool",
+        "Thackley"
+      ],
+      "answer": 1,
+      "fact": "Abbey Hey beat Bury AFC 4–1 at the Abbey Stadium in the third round of the 2021–22 FA Vase."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "How did Abbey Hey get past AFC Liverpool in the fourth round of the 2021–22 FA Vase?",
+      "options": [
+        "Won 6–5 on penalties after a 2–2 draw",
+        "Won 3–1 after extra time",
+        "Won 2–0",
+        "Won in a replay"
+      ],
+      "answer": 0,
+      "fact": "The fourth-round tie at the Abbey Stadium finished 2–2, and Abbey Hey won the penalty shoot-out 6–5."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "Which club did Abbey Hey beat 1–0 away in the second round of the 2021–22 FA Vase?",
+      "options": [
+        "Carlisle City",
+        "Bury AFC",
+        "Parkgate",
+        "Hall Road Rangers"
+      ],
+      "answer": 0,
+      "fact": "Abbey Hey won 1–0 at Carlisle City in the second round of the 2021–22 FA Vase."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 2,
+      "q": "Abbey Hey's 2021–22 FA Vase run began with a 1–0 home win against which club?",
+      "options": [
+        "Hall Road Rangers",
+        "Parkgate",
+        "Sandbach United",
+        "Ashton Athletic"
+      ],
+      "answer": 3,
+      "fact": "Abbey Hey beat Ashton Athletic 1–0 in the first qualifying round at the Abbey Stadium."
+    },
+    {
+      "theme": "Cup Glory",
+      "level": 3,
+      "q": "What was the score when Abbey Hey beat Parkgate in the 2021–22 FA Vase first round?",
+      "options": [
+        "2–1",
+        "5–2",
+        "6–0",
+        "3–0"
+      ],
+      "answer": 2,
+      "fact": "Abbey Hey beat Parkgate 6–0 at home in the first round of the 2021–22 FA Vase."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which former Football League striker, who played for Oldham Athletic and Oxford United, had a spell at Abbey Hey in 2019–20?",
+      "options": [
+        "Chris Killen",
+        "Deane Smalley",
+        "Tom Pope",
+        "Danny Whitaker"
+      ],
+      "answer": 1,
+      "fact": "Deane Smalley, who also played for Oldham Athletic, Oxford United and Plymouth Argyle, played for Abbey Hey in 2019–20."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Rafael and Augustin, the brothers of which Manchester City striker, played for Abbey Hey in 2022–23?",
+      "options": [
+        "Gabriel Jesus",
+        "Julián Álvarez",
+        "Erling Haaland",
+        "Sergio Agüero"
+      ],
+      "answer": 1,
+      "fact": "Rafael and Augustin are brothers of Manchester City and Argentina striker Julián Álvarez; both played for Abbey Hey in 2022–23."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which manager was in charge of Abbey Hey for 18 years until 2002?",
+      "options": [
+        "Jim Clark",
+        "Ken Brown",
+        "Terry Hincks",
+        "Barrie Walker"
+      ],
+      "answer": 0,
+      "fact": "Jim Clark's 18-year reign ended in 2002. Under him, Abbey Hey won the Manchester League Premier Division five times."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which manager took over during the 2009–10 season and led Abbey Hey to the Challenge Cup?",
+      "options": [
+        "Jim Clark",
+        "Tony Hancock",
+        "Matty German",
+        "Barrie Walker"
+      ],
+      "answer": 3,
+      "fact": "Barrie Walker and Andrew Harris sparked a revival at the club; 2009–10 ended with the Challenge Cup, beating Winsford United 3–0."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Who managed Abbey Hey during their 2021–22 FA Vase run before moving on to oversee the youth section?",
+      "options": [
+        "Chris Baguley",
+        "Jim Vince",
+        "Terry Hincks",
+        "Rob Byrne"
+      ],
+      "answer": 2,
+      "fact": "Terry Hincks managed Abbey Hey during the 2021–22 FA Vase run. He stepped down at the end of 2022–23 and stayed at the club to oversee youth development."
+    },
+    {
+      "theme": "Legends",
+      "level": 3,
+      "q": "Which brothers were appointed Abbey Hey managers in May 2023?",
+      "options": [
+        "Ken and Jim Brown",
+        "Barrie and Andrew Walker",
+        "Chris and Jamie Baguley",
+        "Rafael and Augustin Álvarez"
+      ],
+      "answer": 2,
+      "fact": "Chris and Jamie Baguley were appointed on 6 May 2023 after being recommended by outgoing boss Terry Hincks and his assistant Chris Woods."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which Abbey Hey secretary received a BEM in the 2023 King's Birthday Honours?",
+      "options": [
+        "Paul Lawler",
+        "Tony MacAllister",
+        "Terry Hincks",
+        "Jason Dunford"
+      ],
+      "answer": 1,
+      "fact": "Club secretary and former NWCFL committee member Tony MacAllister was awarded the British Empire Medal for charitable work and services to football."
+    },
+    {
+      "theme": "Legends",
+      "level": 2,
+      "q": "Which actor, famous for playing Inspector Morse, was born in Gorton?",
+      "options": [
+        "John Thaw",
+        "David Jason",
+        "Tom Baker",
+        "Bernard Hill"
+      ],
+      "answer": 0,
+      "fact": "John Thaw, the actor behind Inspector Morse, was born in West Gorton in 1942."
+    },
+    {
+      "theme": "Legends",
+      "level": 1,
+      "q": "Which club, founded in Gorton in 1880 as St Mark's (West Gorton), is a famous neighbour of Abbey Hey?",
+      "options": [
+        "Manchester United",
+        "Stockport County",
+        "Oldham Athletic",
+        "Manchester City"
+      ],
+      "answer": 3,
+      "fact": "Manchester City were founded as St Mark's (West Gorton) in 1880, in the same part of east Manchester as Abbey Hey."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 1,
+      "q": "Which league does Abbey Hey play in today?",
+      "options": [
+        "Northern Premier League Premier Division",
+        "Manchester League Premier Division",
+        "National League North",
+        "North West Counties League Premier Division"
+      ],
+      "answer": 3,
+      "fact": "Abbey Hey play in the North West Counties League Premier Division, at Step 5 of the English football pyramid."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "In which year did Abbey Hey join the North West Counties League?",
+      "options": [
+        "2013",
+        "1989",
+        "1998",
+        "2005"
+      ],
+      "answer": 2,
+      "fact": "Abbey Hey were accepted into the North West Counties League in 1998 and started in Division Two in 1998–99."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club did Abbey Hey beat 3–2 away to seal promotion from Division Two in 1998–99?",
+      "options": [
+        "New Mills",
+        "Darwen",
+        "Fleetwood Freeport",
+        "Formby"
+      ],
+      "answer": 1,
+      "fact": "A 3–2 win at Darwen secured promotion to Division One in Abbey Hey's first NWCFL season; they finished runners-up to Fleetwood Freeport."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club finished above Abbey Hey in Division One in 2012–13?",
+      "options": [
+        "Formby",
+        "Fleetwood Freeport",
+        "New Mills",
+        "West Didsbury & Chorlton"
+      ],
+      "answer": 0,
+      "fact": "Abbey Hey finished runners-up to Formby in 2012–13 with 81 points and went up to the Premier Division."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "In which season were Abbey Hey relegated from the Premier Division for the second time?",
+      "options": [
+        "2018–19",
+        "2023–24",
+        "2009–10",
+        "2012–13"
+      ],
+      "answer": 0,
+      "fact": "Abbey Hey finished bottom of the Premier Division in 2018–19 and were relegated to Division One South."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Which club beat Abbey Hey 1–0 in the semi-final of the 2021–22 promotion play-offs?",
+      "options": [
+        "West Didsbury & Chorlton",
+        "Stockport Town",
+        "Sandbach United",
+        "New Mills"
+      ],
+      "answer": 3,
+      "fact": "Abbey Hey finished fourth in 2021–22, then lost 1–0 at New Mills in the play-off semi-final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 2,
+      "q": "Which club did Abbey Hey beat 3–1 in the 2023–24 play-off semi-final?",
+      "options": [
+        "New Mills",
+        "Prestwich Heys",
+        "Sandbach United",
+        "Stockport Town"
+      ],
+      "answer": 2,
+      "fact": "Abbey Hey won 3–1 at Sandbach United in the semi-final and then beat Stockport Town in the final."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "How did Abbey Hey win the 2023–24 play-off final against Stockport Town?",
+      "options": [
+        "5–3 on penalties after a 2–2 draw",
+        "4–1 on penalties after a 1–1 draw",
+        "2–1 after extra time",
+        "1–0"
+      ],
+      "answer": 1,
+      "fact": "Rhys Clooney equalised after Danny McLoughlin's opener, and Abbey Hey won 4–1 on penalties in front of 904 fans at the Abbey Stadium."
+    },
+    {
+      "theme": "Modern Era",
+      "level": 3,
+      "q": "Where did Abbey Hey finish in the North West Counties League Premier Division in 2025–26?",
+      "options": [
+        "13th",
+        "21st",
+        "10th",
+        "18th"
+      ],
+      "answer": 1,
+      "fact": "Abbey Hey finished 13th in 2024–25, their first season back in the Premier Division, and 21st of 24 in 2025–26."
+    }
+  ]
+}
