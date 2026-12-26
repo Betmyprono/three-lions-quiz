@@ -2994,7 +2994,7 @@ export const quizzes = [
       { value: "2026", label: "Back in the EFL" },
     ],
     imageAlt:
-      "Retro framed poster of Rochdale's blue-and-white stadium with ROCHDALE on the stand, a gothic town hall clock tower, a mill chimney and terraced houses behind, a football and a blue-and-white scarf in the foreground, and a RAFC crest with 1907",
+      "Retro framed poster of Rochdale's Spotland Stadium seen from above, with blue-seated stands and DALE spelled out in white on the stand, a RAFC 1907 crest, a Gothic town hall clock tower, a red-brick cotton mill with smoking chimney, a church spire and a canal narrowboat behind, green hills and red-brick terraced houses all around, a cheerful Victorian gentleman mascot in a top hat, blue coat and scarf holding up a blue-and-white rosette and a wicker basket, a football and a blue-and-white scarf in the foreground, and a banner reading Up the Dale!",
     colors: {
       primary: "#2457c5",
       deep: "#07122e",
