@@ -2926,7 +2926,7 @@ export const quizzes = [
       { value: "1895", label: "Founded" },
     ],
     imageAlt:
-      "Retro framed poster of Oldham's blue-and-white stadium with OLDHAM on the stand, a gothic town hall clock tower, a cotton mill chimney and terraced houses behind, a football and a blue-and-white scarf in the foreground, and a OAFC crest with 1895",
+      "Retro framed poster of Oldham's Boundary Park seen from above under snow, with the white main stand, blue-seated stands and icicles on the roofs, a OAFC 1895 crest, Oldham Parish Church, the Town Hall clock tower, the Civic Centre tower, red-brick cotton mills with smoking chimneys and terraced houses behind, an owl mascot in a blue-and-white bobble hat and scarf sitting on a block of ice beside a snowman, a football and a blue-and-white scarf in the foreground, and a banner reading Come on you Latics!",
     colors: {
       primary: "#2f6bd8",
       deep: "#07173d",
