@@ -2858,7 +2858,7 @@ export const quizzes = [
       { value: "1912", label: "Founded" },
     ],
     imageAlt:
-      "Retro framed poster of Newport's amber-and-black stadium with NEWPORT on the stand, the Transporter Bridge, a castle and terraced houses behind, a football and an amber-and-black scarf in the foreground, and a NCAFC crest with 1912",
+      "Retro framed cartoon poster of Rodney Parade seen from above, surrounded by red-brick terraced houses, with a long blue-roofed stand of amber seats, a blue-roofed grey stand, amber hardstanding and a green pitch, the blue Newport Transporter Bridge with its gondola over the River Usk, a red-brick Welsh mansion, a cathedral, castle ruins and a steelworks with a glowing ladle behind, a red Welsh dragon mascot in an amber-and-black striped shirt and scarf holding a leek and waving an amber-and-black flag, a vintage football, a brown suitcase with travel stickers, an amber-and-black NCAFC 1912 crest, and a banner reading COME ON YOU EXILES!",
     colors: {
       primary: "#f2a900",
       deep: "#1f1403",
