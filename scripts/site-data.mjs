@@ -2960,7 +2960,7 @@ export const quizzes = [
       { value: "1876", label: "Founded" },
     ],
     imageAlt:
-      "Retro framed poster of Port Vale's black-and-white stadium with PORT VALE on the stand, bottle kilns, factory chimneys and terraced houses behind, a football and a black-and-white scarf in the foreground, and a PVFC crest with 1876",
+      "Retro framed poster of Port Vale's Vale Park seen from above, with amber-seated stands and PORT VALE on the stand, a PVFC 1876 crest, brick bottle kilns, a park bandstand, the red-brick Wedgwood Institute and a clock-tower town hall behind, a smiling potter mascot in a flat cap at a potter's wheel holding up a black-and-white striped vase, a black-and-white football and scarf in the foreground, and a banner reading Come on you Valiants!",
     colors: {
       primary: "#f3efe4",
       deep: "#15161c",
