@@ -2790,7 +2790,7 @@ export const quizzes = [
       { value: "11,582", label: "Priestfield capacity" },
     ],
     imageAlt:
-      "Retro framed poster of Gillingham's blue-and-white stadium with GILLINGHAM on the stand, Rochester Castle, a church spire and a warship on the Medway behind, a football and a blue-and-white scarf in the foreground, and a GFC crest with 1893",
+      "Retro framed cartoon poster of Gillingham's Priestfield Stadium seen from above, with white roofs and blue seat tiers, white floodlight masts, a green striped pitch, the blue steel frame of the Gordon Road stand and terraced houses with trees all around, Rochester Castle keep and Rochester Cathedral beside the River Medway with a dockyard warship, a friendly white Kentish Invicta horse mascot with a blue-and-white scarf and a flat cap waving a blue flag, a chimney sweep in front of a Dickens-style town house, a blue GFC 1893 shield crest with a white horse, a vintage football and a blue-and-white scarf, over the banner COME ON YOU GILLS",
     colors: {
       primary: "#1d4ed8",
       deep: "#07143d",
