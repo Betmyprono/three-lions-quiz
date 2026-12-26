@@ -2892,7 +2892,7 @@ export const quizzes = [
       { value: "1897", label: "Founded" },
     ],
     imageAlt:
-      "Retro framed poster of Northampton's claret-and-white stadium with NORTHAMPTON on the stand, a clock tower, factory chimneys and terraced houses behind, a football and a claret-and-white scarf in the foreground, and a NTFC crest with 1897",
+      "Retro framed poster of Northampton's Sixfields Stadium seen from above, with the solar-panel stand, the white main stand and the claret north stand, a NTFC 1897 crest, All Saints' Church, the Guildhall, the National Lift Tower, an Eleanor Cross, a shoe factory and a giant leather boot behind, a smiling cobbler mascot sitting on a giant boot and waving a claret-and-white flag, a football and a claret-and-white scarf in the foreground, and a banner reading Come on you Cobblers!",
     colors: {
       primary: "#7a1f3d",
       deep: "#240812",
